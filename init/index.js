@@ -2,7 +2,7 @@ const mongoose = require("mongoose");
 const initData = require("./data.js");
 const Listing = require("../models/listing.js");
 
-const MONGO_URL = "mongodb+srv://bikasharif:FvGIPXrZWGDPGbFi@cluster0.ecqtqlc.mongodb.net/wanderlust";
+const MONGO_URL = "mongodb+srv://kundan:FvGIPXrZWGDPGbFi@cluster0.ecqtqlc.mongodb.net/wanderlust";
 
 main()
   .then(() => {
