@@ -1,18 +1,12 @@
 {
-  "version": 2,
-  "builds": [
+    "routes":[
     {
-      "src": "frontend/package.json",
-      "use": "@vercel/static-build",
-      "config": { "distDir": "build" }
+      "src": "/",
+      "dest": "/"
     },
     {
-      "src": "backend/index.js",
-      "use": "@vercel/node"
+      "src": "/test",
+      "dest": "/"
     }
-  ],
-  "routes": [
-    { "src": "/api/(.*)", "dest": "/backend/index.js" },
-    { "src": "/(.*)", "dest": "/frontend/build/index.html" }
-  ]
+    ]
 }
